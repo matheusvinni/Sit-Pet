@@ -1,0 +1,216 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+ 
+.topo {
+    background: #6b3f93;
+}
+ 
+.topo p{
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    text-align: center;
+    padding: 15px;
+    color: yellow;
+}
+ 
+.logotipo img{
+    width: 150px;
+}
+ 
+.navegacao ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+ 
+.navegacao a{
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #6b3f93;
+}
+ 
+.navegacao a:hover{
+    color: #dede10;
+}
+ 
+.pesquisa input{
+    background: #ffffff;
+    padding: 8px;
+    border-radius: 20px;
+    border: 2px solid #6b3f93;
+    font-size: 15px;
+    width: 350px;
+}
+ 
+.botaologin button{
+    background: #6b3f93;
+    padding: 10px;
+    color: yellow;
+    border-radius: 20px;
+    border: 1px solid #6b3f93;
+    cursor: pointer;
+}
+ 
+.botaologin button:hover {
+    background: rgb(255, 255, 255);
+    color: #6b3f93;
+    border: 1px solid #6b3f93;
+}
+ 
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 22px;
+}
+ 
+.blackfriday {
+    background: black;
+    color: yellow;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 22px;
+}
+ 
+.formulario1 {
+    color: #726c77;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+}
+ 
+.formulario2{
+   color: #726f75;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+
+
+}
+ 
+h2,h3 {
+    margin-top: 15px;
+    font-size: 25px;
+    font-family: Arial, sans-serif;
+    color: #dede10
+}
+h4 {
+    color: white;
+    font-family: Arial,sans-serif;
+    font-size: 15px;
+    margin-top: 10px;
+
+}
+ button {
+    background: #dede10;
+    font-family: Arial,sans-serif;
+    font-size: 25px;
+    color: #6b3f93;
+    border-radius: 15px;
+    border: none;
+    padding: 8px;
+    width: 280px;
+    margin-top: 20px;
+
+ }
+ 
+.meiosite{
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    padding: 25px;
+    background-color: #6b3f93;
+}
+.linharoxa1 {
+ background: #6b3f93;
+ padding: 10px;
+ 
+
+}
+
+.footer1 {
+   
+    background: #dede10;
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding: 125px;
+}
+
+.navegacao2 ul{
+    list-style: none;
+    gap: 30px;
+}
+ 
+.navegacao2 a{
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #6b3f93;
+}
+ 
+.navegacao2 a:hover{
+    color: #ffffff;
+}
+ 
+.endereco {
+     font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    color: #6b3f93;
+}
+ 
+.contato {
+     font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    color: #6b3f93;
+}
+.direitosreservados {
+    background: black;
+    color: #dede10;
+    text-align: center;
+    padding: 16px;
+     font-family: Arial, sans-serif;
+}
+ 
+.inputm {
+ margin-right: -308px;
+}
+ 
+.inputf {
+ margin-right: -308px;
+}
+
+.baixeapp img{
+    width: 160px;    
+ 
+}
+ 
+.baixeapp {
+    flex-direction: column;
+    gap: 20px;
+    display: flex;
+}
+
+.redes_sociais img{
+    width: 40px;
+    padding-right: 10px;
+}
+ .redes_sociais h4 {
+    padding-bottom: 15px;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    color: #6b3f93;
+ }
+ input {
+width: 250px;
+border-radius: 20px;
+padding: 17px;
+
+ }

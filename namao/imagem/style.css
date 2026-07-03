@@ -1,0 +1,159 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+.topo{
+    background:#6b3f93;
+}
+
+.topo p {
+    font-family:Arial, sans-serif;
+    font-weight: bold;
+    text-align:center;
+    padding:15px;
+    color:yellow;
+}
+
+.logotipo img{
+    width: 150px;
+}
+
+.menu {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+    padding: 22px;
+}
+
+.navegacao ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+.navegacao a{
+    text-decoration:none;
+    color:#6b3f93;
+    font-weight:bold;
+    font-family:Arial, sans-serif;
+}
+
+.navegacao a:hover{
+    color:#dede10;
+}
+
+.inserir input{
+    width:350px;
+    padding:8px;
+    border:2px solid #6b3f93;
+    border-radius:20px;
+    background:#dede10;
+    font-size: 15px;
+}
+
+.botaologin button{
+    background:#6b3f93;
+    color:yellow;
+    border:none;
+    padding:10px 20px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.botaologin button:hover{
+    background: yellow;
+    color:#6b3f93;
+}
+
+/* BLACK FRIDAY */
+.black-friday {
+    background:black;
+    color:yellow;
+    text-align:center;
+    padding:25px;
+}
+
+.black-friday h1{
+    font-size:23px;
+    font-family:Arial, sans-serif;
+}
+
+
+/* Formulário */
+form {
+    display: grid;                /* Ativa o Grid */
+    place-items: center;          /* Centraliza tanto na vertical quanto na horizontal */
+}
+
+p {
+    color:#6b3f93;
+    margin-top:15px;
+    margin-bottom:5px;
+    font-size:20px;
+    font-family:Arial, sans-serif;
+}
+
+input{
+    background:#dede10;
+    border:2px solid #6b3f93;
+    border-radius:10px;
+    padding:15px;
+    font-size:18px;
+    width: 650px;
+}
+
+h3,h2 {
+    margin-top: 15px;   
+    font-size:20px;
+    font-family:Arial, sans-serif;
+    color:#6b3f93;
+}
+
+.sexo {
+    color:#6b3f93;
+    font-size:22px;
+    font-family:Arial, sans-serif;
+}
+
+.sexo input{
+    margin:-300px;
+}
+
+
+
+/* RODAPÉ */
+footer{
+    margin-top:50px;
+}
+
+.rodape-conteudo{
+    background:#dede10;
+    padding:40px;
+    display:flex;
+    justify-content:space-around;
+}
+
+.rodape-conteudo h2,
+.rodape-conteudo h3{
+    color:#6b3f93;
+    margin-bottom:15px;
+}
+
+.rodape-conteudo p,
+.rodape-conteudo li{
+    color:#6b3f93;
+    margin-bottom:5px;
+}
+
+.rodape-conteudo ul{
+    list-style:none;
+}
+
+.copyright{
+    background:black;
+    color:yellow;
+    text-align:center;
+    padding:15px;
+}

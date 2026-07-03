@@ -1,0 +1,464 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.topo {
+    background: #6b3f93;
+}
+
+.topo p{
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    text-align: center;
+    padding: 15px;
+    color: yellow;
+}
+
+.logotipo img{
+    width: 150px;
+}
+
+.navegacao ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navegacao a{
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #6b3f93;
+}
+
+.navegacao a:hover{
+    color: #dede10;
+}
+
+.pesquisa input{
+    background: #dede10;
+    padding: 8px;
+    border-radius: 20px;
+    border: 2px solid #6b3f93;
+    font-size: 15px;
+    width: 350px;
+}
+
+.botaologin button{
+    background: #6b3f93;
+    padding: 10px;
+    color: yellow;
+    border-radius: 20px;
+    border: 1px solid #6b3f93;
+    cursor: pointer;
+}
+
+.botaologin button:hover {
+    background: yellow;
+    color: #6b3f93;
+    border: 1px solid #6b3f93;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 22px;
+}
+
+
+/* BLACK FRIDAY */
+.blackfriday {
+    background: black;
+    color: yellow;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 22px;
+}
+
+.linharoxo1 {
+    background: #6b3f93;
+    padding: 8px;
+}
+
+
+/* BANNER */
+
+.banner-img img{
+    width: 100%;
+}
+
+/* BENEFÍCIOS */
+.beneficios{
+    background-color: #d6dc09;
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding: 20px;
+    margin-top: -4px;
+}
+
+.beneficio{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #6b3f98;
+    font-size: 28px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+/* QUEM SOMOS */
+.quem-somos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 80px;
+}
+
+.quem-img img{
+    width: 500px;
+    border-radius: 20px;
+}
+
+.quem-texto{
+    width: 400px;
+}
+
+.quem-texto h2{
+    color: #6b3f98;
+    font-size: 55px;
+    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.quem-texto p{
+    line-height: 1.7;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* ATENDIMENTO */
+.atendimento{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 40px 80px;
+}
+
+.atendimento-texto h2{
+    color: #6b3f98;
+    font-size: 60px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.atendimento-img img {
+    width: 500px;
+    height: 250px;
+    background-color: #b8cbb8;
+    border-radius: 30px;
+}
+ 
+
+/* SERVIÇOS */
+.servicos{
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.servicos h2{
+    color: #6b3f98;
+    font-family: Arial, sans-serif;
+    font-size: 45px;
+    margin-bottom: 40px;
+}
+
+.cards-servicos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.icone img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #ddd;
+}
+
+.card p{
+    color: #6b3f98;
+    font-family: 'VT323', monospace;
+    font-size: 25px;
+}
+
+/* PARCEIROS */
+.parceiros{
+    text-align: center;
+    padding: 40px;
+}
+
+.parceiros h2{
+    color: #6b3f98;
+    font-family: Arial, sans-serif;
+    font-size: 45px;
+    margin-bottom: 30px;
+}
+
+.logos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    color: #6b3f98;
+}
+
+.logos h3{
+    font-size: 45px;
+}
+
+/* CONTATO */
+.contato1{
+    background-color: #6b3f98;
+    padding-bottom: 115px;
+}
+
+.contato1 h2{
+    text-align: center;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 50px;
+    margin-bottom: 13px;
+    padding-top: 35px;
+}
+
+form{
+    max-width: 800px;
+    margin: auto;
+}
+
+label{
+    display: block;
+    color: yellow;
+    margin-bottom: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+input,
+textarea{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+textarea{
+    height: 150px;
+    resize: none;
+}
+
+.linha{
+    display: flex;
+    gap: 20px;
+}
+
+.campo{
+    width: 100%;
+}
+
+form button{
+    background-color: #d6dc09;
+    color: #6b3f98;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    float: right;
+    margin-top: 28px;
+}
+
+
+
+.linharoxo2 {
+    background: #6b3f93;
+    padding: 8px;
+}
+
+
+.footergrupo1 {
+    background: #dede10;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+}
+
+.navegacao2 ul{
+    list-style: none;
+    gap: 30px;
+}
+
+.navegacao2 li {
+    margin-bottom: 8px;
+}
+
+.navegacao2 a{
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #6b3f93;
+}
+
+.navegacao2 a:hover{
+    color: #d8744e;
+}
+
+.endereco {
+    font-family: Arial, sans-serif;
+    color: #6b3f93;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.contato {
+    font-family: Arial, sans-serif;
+    color: #6b3f93;
+    font-weight: bold;
+    font-size: 15px; 
+}
+
+.copyright {
+    background: black;
+    color: #dede10;
+    text-align: center;
+    padding: 15px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+
+.baixeapp {
+    display: flex;
+    flex-direction: column; 
+    gap: 20px;
+}
+
+ /* Rodapé */
+.redes_sociais h4{
+    padding-bottom: 20px;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    color: #6b3f93;
+}
+
+.redes_sociais img{
+    width: 30px;
+    padding-right: 10px;
+}
+
+.redes_sociais a{
+    display: inline-block;
+}
+
+
+
+.baixeapp img{
+    width: 160px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* RESPONSIVO */
+@media(max-width: 1000px){
+
+    .menu,
+    .quem-somos,
+    .atendimento,
+    .linha{
+        flex-direction: column;
+    }
+
+    .beneficios{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .quem-img,
+    .atendimento-img{
+        width: 100%;
+    }
+
+    .quem-texto{
+        width: 100%;
+        text-align: center;
+    }
+
+    .logos{
+        flex-wrap: wrap;
+    }
+}
